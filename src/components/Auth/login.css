@@ -1,0 +1,88 @@
+/* Full page background */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background: #f5f6fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+/* Card box */
+.login-card {
+  width: 350px;
+  background: #ffffff;
+  padding: 30px 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title */
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  display: block;        /* 🔥 Forces each input to take a new line */
+  box-sizing: border-box;
+  padding: 12px;
+  margin-top: 14px;      /* 🔥 Nice gap between inputs */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-card input{
+  margin-bottom: 10px;
+}
+
+/* Input focus effect */
+.login-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 6px rgba(52, 152, 219, 0.25);
+}
+
+/* Login button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #3498db;
+  border: none;
+  margin-top: 16px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Hover button */
+.login-btn:hover {
+  background: #2d89c6;
+}
+
+/* Signup text (bottom) */
+.signup-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* Signup "Create one" link */
+.signup-text span {
+  color: #3498db;
+  font-weight: 600;
+  cursor: pointer;
+}
